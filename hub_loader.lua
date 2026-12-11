@@ -23,8 +23,8 @@ local Config = {
     Subtitle = "Multi-Script Loader • v1.3",
     Theme = "Cyber", -- Cyber | Midnight | Glass | Neon
 
-    -- Remote scripts_db.lua URL (replace YOUR_USER/YOUR_REPO when pushed to GitHub)
-    DatabaseUrl = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/scripts_db.lua",
+    -- Remote scripts_db.lua URL
+    DatabaseUrl = "https://raw.githubusercontent.com/maikoljackson/Tinyscript-multi-hub/main/scripts_db.lua",
     LocalDatabaseFile = "scripts_db.lua", -- Fallback for local executor workspace testing
 
     Links = {
