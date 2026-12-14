@@ -1,0 +1,12 @@
+# Keep private backend, obfuscator, and local notes out of public GitHub repo
+cloudflare_worker.js
+custom_obf.py
+pages_site/
+wrangler.jsonc
+wrangler.pages.jsonc
+.wrangler/
+prompt.txt.txt
+scripts da dare all ai.txt
+hub_loader_obf.lua
+*.png
+__pycache__/
